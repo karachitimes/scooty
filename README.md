@@ -16,4 +16,4 @@ Pehli login par password mit jata hai aur sirf hash rehta hai. Password badalna 
 
 ## App
 `config.js` mein `/exec` link likhne se login par link nahi poochega.
-Is folder ki file badlein to `sw.js` mein `V` barhayein.
+Is folder ki file badlein to `sw.js` mein `V` barhayein. 
